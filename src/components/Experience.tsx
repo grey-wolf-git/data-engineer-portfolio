@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Briefcase, Calendar, MapPin, Award } from 'lucide-react';
+import { Briefcase, Calendar, Award } from 'lucide-react';
 import { Experience } from '../types';
 
 export const ExperienceComponent: React.FC = () => {
