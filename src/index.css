@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased text-slate-300 bg-slate-950 selection:bg-cyan-500/20 selection:text-cyan-300;
+  }
+}
+
+@layer utilities {
+  /* Glassmorphism utility card styling */
+  .glass-card {
+    background: rgba(15, 23, 42, 0.45);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .glass-card-hover {
+    @apply transition-all duration-300 hover:border-cyan-500/30 hover:bg-slate-900/60 hover:shadow-neon-cyan;
+  }
+
+  .glass-card-hover-purple {
+    @apply transition-all duration-300 hover:border-purple-500/30 hover:bg-slate-900/60 hover:shadow-neon-purple;
+  }
+
+  .glass-card-hover-emerald {
+    @apply transition-all duration-300 hover:border-emerald-500/30 hover:bg-slate-900/60 hover:shadow-neon-emerald;
+  }
+
+  /* Text gradients */
+  .text-glow-cyan {
+    text-shadow: 0 0 10px rgba(34, 211, 238, 0.2);
+  }
+
+  .text-glow-purple {
+    text-shadow: 0 0 10px rgba(168, 85, 247, 0.2);
+  }
+
+  .text-gradient-cyan-blue {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-sky-400 to-blue-500;
+  }
+
+  .text-gradient-purple-pink {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-500;
+  }
+
+  .text-gradient-emerald-cyan {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-500;
+  }
+
+  /* Custom glow shapes */
+  .glow-radial-cyan {
+    background: radial-gradient(circle, rgba(34, 211, 238, 0.15) 0%, transparent 60%);
+  }
+
+  .glow-radial-purple {
+    background: radial-gradient(circle, rgba(168, 85, 247, 0.15) 0%, transparent 60%);
+  }
+
+  /* Custom grid representing microchips or networks */
+  .data-grid-pattern {
+    background-size: 40px 40px;
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+  }
+}
+
+/* Base resets & customization */
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 9999px;
+}
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 211, 238, 0.3);
+}

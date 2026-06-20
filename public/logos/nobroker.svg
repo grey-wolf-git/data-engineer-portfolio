@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40">
+  <text x="0" y="32" font-family="Arial, sans-serif" font-weight="900" font-size="28" fill="#E21B22" letter-spacing="-1">
+    NOBROKER<tspan font-size="14" dy="-10" font-weight="700">.COM</tspan>
+  </text>
+  <path d="M185 10 L195 20 L185 30" fill="none" stroke="#E21B22" stroke-width="4" stroke-linecap="round"/>
+</svg>
