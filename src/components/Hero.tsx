@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ArrowDown, Cpu, ChevronRight, HardDrive, GitBranch, FileText } from 'lucide-react';
+import { ArrowDown, Cpu, ChevronRight, FileText } from 'lucide-react';
 
 export const Hero: React.FC<{ onOpenResume?: () => void }> = ({ onOpenResume }) => {
   // Animation variants

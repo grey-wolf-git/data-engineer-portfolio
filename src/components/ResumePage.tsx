@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import { motion } from 'framer-motion';
 import { Save, Edit3, Eye, ArrowLeft, Printer, CheckCircle } from 'lucide-react';
 import { resumeData as initialData } from '../data/resumeData';
 

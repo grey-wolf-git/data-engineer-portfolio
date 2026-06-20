@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Mail, MapPin, Linkedin, Github, Send, Terminal, CheckCircle, ShieldAlert } from 'lucide-react';
+import { Mail, MapPin, Linkedin, Github, Send, Terminal, CheckCircle } from 'lucide-react';
 
 export const Contact: React.FC = () => {
   const [formData, setFormData] = useState({
